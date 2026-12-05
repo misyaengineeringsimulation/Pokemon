@@ -1,0 +1,6 @@
+{
+  "name": "Pokémon Survivor Arena",
+  "description": "Self-contained 2D arena survivor roguelite with 20 playable Pokémon, Lv.6 Mega evolutions, 10 escalating boss stages, permanent gear upgrades, and multi-slot local account saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
